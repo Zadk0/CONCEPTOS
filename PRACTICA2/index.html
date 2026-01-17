@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Comandos Básicos de Git</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, Arial, sans-serif; margin: 40px; line-height: 1.6; }
+    h1 { color: #2b2d42; margin-bottom: 0.5rem; }
+    .intro { color: #555; margin-bottom: 1.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card { border: 1px solid #ddd; border-radius: 10px; padding: 16px; background: #fafafa; }
+    .cmd { font-weight: 600; color: #1f3b73; }
+    code { background: #f0f3f7; padding: 2px 6px; border-radius: 6px; }
+    .note { font-size: 0.95rem; color: #7a3b00; background: #fff3cd; border: 1px solid #ffeeba; padding: 10px; border-radius: 8px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Comandos básicos de Git y terminal</h1>
+  <p class="intro">Guía breve para entender qué hace cada comando. Úsala como referencia rápida.</p>
+
+  <section class="grid">
+    <article class="card">
+      <div class="cmd">git commit -m "mensaje"</div>
+      <p>Crea un commit (un punto en el historial) con un mensaje que describe los cambios preparados.</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">git add .</div>
+      <p>Añade todos los archivos modificados del directorio actual al área de preparación (staging) para el próximo commit.</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">git bash</div>
+      <p>Terminal para Windows que permite ejecutar comandos de Git y utilidades tipo Unix.</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">code .</div>
+      <p>Abre el directorio actual en Visual Studio Code.</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">mkdir nombre</div>
+      <p>Crea un nuevo directorio (carpeta) con el nombre indicado.</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">cd Ruta</div>
+      <p>Cambia el directorio de trabajo a la ruta especificada.</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">git log</div>
+      <p>Muestra el historial de commits del repositorio (autor, fecha, mensaje, hash).</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">touch Archivo</div>
+      <p>Crea un archivo vacío con el nombre indicado (o actualiza su fecha de modificación).</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">git init</div>
+      <p>Inicializa un nuevo repositorio Git en el directorio actual (crea la carpeta oculta <code>.git</code>).</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">git status</div>
+      <p>Muestra el estado del repositorio: cambios sin preparar, preparados, y archivos sin seguimiento.</p>
+    </article>
+
+    <article class="card">
+      <div class="cmd">git merge</div>
+      <p>Combina el historial de otra rama en la rama actual, creando un commit de fusión si es necesario.</p>
+      <div class="note"><strong>Nota:</strong> El comando correcto es <code>git merge</code>, no <code>git marged</code>.</div>
+    </article>
+  </section>
+</body>
+</html>
